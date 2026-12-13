@@ -20,7 +20,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/base.mk)
 
 # Inherit some common TWRP stuff
-$(call inherit-product, vendor/twrp/config/common.mk)
+$(call inherit-product, vendor/pb/config/common.mk)
 
 PRODUCT_RELEASE_NAME := j7toplte
 
@@ -36,7 +36,7 @@ PRODUCT_HOST_PACKAGES += dtbhtoolExynos
 
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := j7toplte
-PRODUCT_NAME := twrp_j7toplte
+PRODUCT_NAME := pb_j7toplte
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := Samsung Galaxy J7 (2018)
 PRODUCT_MANUFACTURER := samsung
